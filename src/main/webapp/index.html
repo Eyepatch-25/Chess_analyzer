@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Grandmaster Chess</title>
+
+<link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.css">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">Grandmaster</div>
+</header>
+
+<!-- MAIN -->
+<main class="container">
+
+  <!-- LEFT -->
+  <div class="left-panel">
+    <div class="board-wrapper">
+      <div id="board"></div>
+    </div>
+
+    <div class="controls">
+      <!-- Navigation arrows -->
+      <div class="nav-controls">
+		<button id="btnBack" class="nav-btn disabled" onclick="goBack()" title="Previous move (←)">
+		  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+		    <polyline points="15 18 9 12 15 6"/>
+		  </svg>
+		</button>
+		<button id="btnForward" class="nav-btn disabled" onclick="goForward()" title="Next move (→)">
+		  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+		    <polyline points="9 18 15 12 9 6"/>
+		  </svg>
+		</button>
+      </div>
+
+      <button onclick="resetGame()">Reset Position</button>
+    </div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="right-panel">
+
+    <div class="card">
+      <h2>Opening</h2>
+      <p id="opening">Loading...</p>
+    </div>
+
+    <div class="card engine">
+      <div>
+        <span>BEST MOVE</span>
+        <h3 id="bestMove">-</h3>
+      </div>
+      <div>
+        <span>EVAL</span>
+        <h3 id="eval">-</h3>
+      </div>
+    </div>
+
+    <div class="card moves">
+      <h3>Move History</h3>
+      <div id="moves"></div>
+    </div>
+
+  </div>
+
+</main>
+
+<!-- LIBS -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.12.1/chess.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/chessboard-js/1.0.0/chessboard-1.0.0.min.js"></script>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
